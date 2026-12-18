@@ -1,0 +1,8 @@
+Senior Software Engineer
+
+We are looking for a senior software engineer to build subscription products.
+You will design APIs in Python and TypeScript, run A/B testing and
+experimentation, and own services on AWS with Docker and Kubernetes.
+Experience with React, GraphQL, SQL, Redis, CI/CD, automated testing,
+system design, distributed systems, and technical leadership is required.
+Familiarity with machine learning and Kafka is a plus.

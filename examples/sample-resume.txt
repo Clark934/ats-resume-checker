@@ -1,0 +1,58 @@
+Jane Doe
+jane.doe@example.com | (555) 123-4567 | linkedin.com/in/janedoe | github.com/janedoe
+New York, NY
+
+Summary
+Software engineer with 6 years building web products in Python and TypeScript.
+Focus on APIs, experimentation, and shipping measurable improvements.
+
+Experience
+Senior Software Engineer, Acme Corp, New York, NY
+Jan 2022 - Present
+- Led a team of 4 engineers building a subscription paywall used by 2 million users
+- Shipped A/B testing framework; ran 12 experiments and lifted conversion by 8%
+- Reduced API latency by 45% by adding Redis caching to 30 endpoints
+- Built CI/CD pipeline with automated testing, cutting release time from 2 hours to 15 minutes
+- Mentored 3 junior engineers through code review and pairing
+
+Software Engineer, Beta Labs, Remote
+Jun 2019 - Dec 2021
+- Developed React dashboard used by 500 internal users every day
+- Migrated 20 services to Docker and Kubernetes, saving $40k per year
+- Improved test coverage from 55% to 90% across 3 codebases
+- Automated weekly reporting with Python and SQL, saving 6 hours per week
+
+Skills
+Python, TypeScript, JavaScript, React, SQL, PostgreSQL, Redis, Docker,
+Kubernetes, AWS, GraphQL, REST APIs, CI/CD, A/B testing, experimentation,
+system design, distributed systems, code review, automated testing
+
+Education
+M.S. Computer Science, State University, 2017 - 2019
+B.S. Mathematics, State University, 2013 - 2017
+
+Projects
+Open-source ATS resume checker (Python)
+- Built a local CLI that scores resumes against job descriptions with zero uploads
+- Wrote unit tests covering parsing, keyword matching, and formatting checks
+
+Certifications
+AWS Certified Solutions Architect, 2023
+
+Languages
+English (fluent), Mandarin (native)
+
+Additional Experience
+Software Engineering Intern, Gamma Startup, Boston, MA
+Jun 2018 - Aug 2018
+- Built internal tooling in Python that automated data checks for 12 analysts
+- Presented project results to 40 stakeholders at the end of the internship
+
+Teaching Assistant, State University, Boston, MA
+Sep 2017 - May 2019
+- Led weekly labs for 60 students in data structures and algorithms
+- Graded 300 assignments per term and held office hours twice a week
+
+Honors
+Dean's List, State University, 2015 - 2017
+Hackathon finalist, City Tech Fest, 2018
